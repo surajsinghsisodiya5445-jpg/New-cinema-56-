@@ -1,0 +1,13 @@
+{
+  "appId": "com.newstarwaves.cinema56x",
+  "appName": "NSW Cinema 56X",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
